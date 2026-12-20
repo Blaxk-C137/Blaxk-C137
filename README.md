@@ -19,3 +19,6 @@
 [![](https://visitcount.itsvg.in/api?id=Blaxk-C137&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+## 🌱 Open Source
+Contributing upstream to actively maintained projects — recent merged PRs include [ai/size-limit](https://github.com/ai/size-limit/pull/421), [harrisiirak/cron-parser](https://github.com/harrisiirak/cron-parser/pull/501), and [open-circle/valibot](https://github.com/open-circle/valibot/pull/1836), with hardware-linked work in progress (esptool, rtl_433, python-can, CNCjs). Portfolio: https://blaxk.vercel.app
