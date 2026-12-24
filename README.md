@@ -1,8 +1,12 @@
+<div align="center">
+
 ![BLAXK — building scalable automation & AI systems](assets/blaxk-ascii.svg)
 
-**Blaxk — I build with AI, properly.**
+## Blaxk — I build with AI, properly.
 
 Automation, bots, and software for students, creators, and businesses. Currently studying Mechatronics Engineering.
+
+`automation · bots · software`
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/eboh_999) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/u/Black_Ambassador) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@TheBlackAmb) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:francisebohjohn@gmail.com) 
@@ -22,3 +26,5 @@ Automation, bots, and software for students, creators, and businesses. Currently
 [![](https://visitcount.itsvg.in/api?id=Blaxk-C137&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+</div>
