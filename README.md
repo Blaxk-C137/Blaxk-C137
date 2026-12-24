@@ -1,7 +1,5 @@
 ![BLAXK — building scalable automation & AI systems](assets/blaxk-ascii.svg)
 
-**Blaxk — Building Scalable Automation & AI Systems**
-
 I build automation-first products and experimental systems — from AI-powered bots to gesture-controlled interfaces like Shape Ninja and Midas Touch — turning ideas into usable, scalable tools.
 
 I'm open to collaborating on high-impact AI, automation, and software products, especially for students, creators, and emerging markets. I'm currently looking for help with scaling from prototype to production, backend architecture and system design, and monetization and distribution, while learning advanced Python, system design, computer vision, and API-driven architectures.
