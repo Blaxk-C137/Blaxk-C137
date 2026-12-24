@@ -1,10 +1,8 @@
 ![BLAXK — building scalable automation & AI systems](assets/blaxk-ascii.svg)
 
-I build automation-first products and experimental systems — from AI-powered bots to gesture-controlled interfaces like Shape Ninja and Midas Touch — turning ideas into usable, scalable tools.
+**Blaxk — I build with AI, properly.**
 
-I'm open to collaborating on high-impact AI, automation, and software products, especially for students, creators, and emerging markets. I'm currently looking for help with scaling from prototype to production, backend architecture and system design, and monetization and distribution, while learning advanced Python, system design, computer vision, and API-driven architectures.
-
-Ask me about automation systems, building bots, AI tools, rapid prototyping, and turning ideas into products. I don't build for fun — I build systems that can scale, automate, and generate value.
+Automation, bots, and software for students, creators, and businesses. Currently studying Mechatronics Engineering.
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/eboh_999) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/u/Black_Ambassador) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@TheBlackAmb) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:francisebohjohn@gmail.com) 
