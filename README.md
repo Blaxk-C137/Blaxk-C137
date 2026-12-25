@@ -1,4 +1,4 @@
-![BLAXK — building scalable automation & AI systems](assets/blaxk-ascii.svg)
+![BLAXK — building scalable automation & AI systems](assets/blaxk-ascii.svg?v=3)
 
 <div align="center">
 
