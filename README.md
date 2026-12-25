@@ -1,6 +1,6 @@
-<div align="center">
-
 ![BLAXK — building scalable automation & AI systems](assets/blaxk-ascii.svg)
+
+<div align="center">
 
 ## Blaxk — I build with AI, properly.
 
